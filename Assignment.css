@@ -1,0 +1,32 @@
+h1{
+    color: red;
+}
+i{
+    color: #0ad93e;
+}
+.clr{
+
+    background-color: yellow;
+    font-weight: bold;
+}
+.italic{
+    text-decoration: underline;
+}
+.main{
+  letter-spacing: 5px;
+  color: brown;}
+.text{
+    color: red;
+    font-size: 20px;
+}
+.sml_font{
+    font-size: 8px;
+    color: red;
+}
+.italic_1{
+    font-style: italic;
+    color: red;
+}
+h3{
+    color:red;
+}
